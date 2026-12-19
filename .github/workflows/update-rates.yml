@@ -3,8 +3,9 @@ name: Update daily gold & silver rates
 on:
   schedule:
     # Nepal is UTC+5:45. Rates are usually published mid-morning NPT.
-    - cron: "30 5 * * *"    # 11:15 AM Nepal time
-    - cron: "15 10 * * *"   # 3:45 PM Nepal time (backup run)
+    - cron: "0 5 * * *"     # 10:45 AM Nepal time (05:00 UTC)
+    - cron: "20 5 * * *"    # 11:05 AM Nepal time (05:20 UTC)
+
   workflow_dispatch:        # allow manual runs from the Actions tab
 
 permissions:
