@@ -2,10 +2,10 @@ name: Update daily gold & silver rates
 
 on:
   schedule:
-    # Every 5 minutes from 10:32 AM to 11:02 AM Nepal time (UTC+5:45).
+    # Every 10 minutes from 10:32 AM to 11:02 AM Nepal time (UTC+5:45).
     # GitHub may start these late; see GUIDE.md for an on-time trigger.
-    - cron: "47,52,57 4 * * *"
-    - cron: "2,7,12,17 5 * * *"
+    - cron: "47,57 4 * * *"
+    - cron: "7,17 5 * * *"
 
   workflow_dispatch:        # allow manual runs from the Actions tab
 
@@ -40,7 +40,7 @@ jobs:
             exit 0
           fi
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
           git add gold_data_rows.json
           git commit -m "chore: update rates $(date -u +%F)"
           git push
