@@ -2,10 +2,9 @@ name: Update daily gold & silver rates
 
 on:
   schedule:
-    # Every 10 minutes from 10:32 AM to 11:02 AM Nepal time (UTC+5:45).
-    # GitHub may start these late; see GUIDE.md for an on-time trigger.
-    - cron: "47,57 4 * * 0-5"
-    - cron: "7,17 5 * * 0-5"
+    # Runs every 10 mins from 10:32 AM to 11:02 AM NPT (Sun–Fri, skips Sat)
+    - cron: '47,57 4 * * 0-5'  # 10:32 AM & 10:42 AM NPT (04:47 & 04:57 UTC)
+    - cron: '7,17 5 * * 0-5'   # 10:52 AM & 11:02 AM NPT (05:07 & 05:17 UTC)
 
   workflow_dispatch:        # allow manual runs from the Actions tab
 
