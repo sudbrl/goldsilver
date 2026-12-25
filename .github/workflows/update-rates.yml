@@ -4,8 +4,8 @@ on:
   schedule:
     # Every 10 minutes from 10:32 AM to 11:02 AM Nepal time (UTC+5:45).
     # GitHub may start these late; see GUIDE.md for an on-time trigger.
-    - cron: "47,57 4 * * *"
-    - cron: "7,17 5 * * *"
+    - cron: "47,57 4 * * * 0-5"
+    - cron: "7,17 5 * * * 0-5"
 
   workflow_dispatch:        # allow manual runs from the Actions tab
 
